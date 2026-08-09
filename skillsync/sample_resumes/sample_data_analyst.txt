@@ -1,0 +1,26 @@
+Priya Sharma
+Aspiring Data Analyst
+
+EDUCATION
+B.Tech in Computer Science, 2023 - 2026
+Relevant coursework: Statistics, Database Management Systems, Data Structures
+
+SKILLS
+Python, SQL, Pandas, NumPy, Data Analysis, Data Visualization, Tableau, Power BI, Git, Statistics
+
+PROJECTS
+- Built a sales analytics dashboard in Power BI, reducing manual reporting time by 40%
+- Analyzed a 50,000-row customer dataset using Pandas and SQL to identify churn patterns
+- Created a Python script to automate weekly data cleaning for a 10+ column dataset
+
+EXPERIENCE
+Data Analyst Intern, Summer 2025
+- Queried production databases with SQL to generate weekly KPI reports for 3 teams
+- Built interactive Tableau dashboards used by 20+ stakeholders
+- Presented findings to senior leadership, improving decision turnaround by 15%
+
+CERTIFICATIONS
+Google Data Analytics Professional Certificate
+
+SOFT SKILLS
+Communication, Problem Solving, Time Management

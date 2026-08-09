@@ -1,0 +1,11 @@
+{
+  "Programming Languages": ["Python", "Java", "JavaScript", "TypeScript", "C++", "C", "C#", "Go", "Rust", "Kotlin", "Swift", "PHP", "R", "Ruby", "SQL", "Scala"],
+  "Web Development": ["React", "Angular", "Vue", "Node.js", "Express", "Django", "Flask", "FastAPI", "HTML", "CSS", "Tailwind", "Bootstrap", "REST API", "GraphQL", "Next.js", "Redux"],
+  "Data & Machine Learning": ["Machine Learning", "Deep Learning", "NLP", "Computer Vision", "TensorFlow", "PyTorch", "scikit-learn", "Pandas", "NumPy", "Data Analysis", "Data Visualization", "Tableau", "Power BI", "Statistics", "Neural Networks", "OpenCV", "Keras"],
+  "Databases": ["MySQL", "PostgreSQL", "MongoDB", "SQLite", "Redis", "Firebase", "Oracle", "DynamoDB", "Elasticsearch"],
+  "Cloud & DevOps": ["AWS", "Azure", "GCP", "Docker", "Kubernetes", "CI/CD", "Jenkins", "Git", "GitHub", "Linux", "Terraform", "Nginx", "Ansible"],
+  "Mobile Development": ["Android", "iOS", "Flutter", "React Native", "SwiftUI", "Jetpack Compose"],
+  "Design": ["Figma", "Adobe XD", "UI Design", "UX Research", "Wireframing", "Prototyping", "Photoshop", "Illustrator"],
+  "Tools & Practices": ["Agile", "Scrum", "JIRA", "Postman", "Unit Testing", "System Design", "Microservices", "OOP", "Data Structures", "Algorithms"],
+  "Soft Skills": ["Communication", "Leadership", "Teamwork", "Problem Solving", "Time Management", "Public Speaking", "Project Management"]
+}

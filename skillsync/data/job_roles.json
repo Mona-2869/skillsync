@@ -1,0 +1,98 @@
+[
+  {
+    "id": "backend-dev",
+    "title": "Backend Developer",
+    "category": "Software Engineering",
+    "description": "Designs and builds server-side logic, APIs, and databases that power applications, focusing on performance, scalability, and reliability.",
+    "required_skills": ["Python", "Java", "SQL", "REST API", "Git", "Data Structures", "Algorithms"],
+    "nice_to_have": ["Docker", "AWS", "Microservices", "Redis"]
+  },
+  {
+    "id": "frontend-dev",
+    "title": "Frontend Developer",
+    "category": "Software Engineering",
+    "description": "Builds user-facing interfaces and interactive experiences using modern web frameworks, with an eye for performance and usability.",
+    "required_skills": ["JavaScript", "React", "HTML", "CSS", "Git"],
+    "nice_to_have": ["TypeScript", "Next.js", "Tailwind", "Redux", "UI Design"]
+  },
+  {
+    "id": "fullstack-dev",
+    "title": "Full Stack Developer",
+    "category": "Software Engineering",
+    "description": "Works across the entire stack, from database design to frontend interfaces, shipping complete features end to end.",
+    "required_skills": ["JavaScript", "React", "Node.js", "SQL", "REST API", "Git"],
+    "nice_to_have": ["MongoDB", "Docker", "AWS", "TypeScript"]
+  },
+  {
+    "id": "data-analyst",
+    "title": "Data Analyst",
+    "category": "Data",
+    "description": "Analyzes structured data to uncover trends and insights, and communicates findings through dashboards and reports.",
+    "required_skills": ["SQL", "Data Analysis", "Data Visualization", "Statistics", "Python"],
+    "nice_to_have": ["Tableau", "Power BI", "Pandas", "R"]
+  },
+  {
+    "id": "data-scientist",
+    "title": "Data Scientist",
+    "category": "Data",
+    "description": "Builds statistical and machine learning models to solve business problems and extract predictive insight from data.",
+    "required_skills": ["Python", "Machine Learning", "Statistics", "Pandas", "NumPy", "Data Analysis"],
+    "nice_to_have": ["Deep Learning", "TensorFlow", "PyTorch", "scikit-learn", "SQL"]
+  },
+  {
+    "id": "ml-engineer",
+    "title": "Machine Learning Engineer",
+    "category": "Data",
+    "description": "Takes ML models from research into production, building pipelines for training, deployment, and monitoring at scale.",
+    "required_skills": ["Python", "Machine Learning", "TensorFlow", "PyTorch", "scikit-learn"],
+    "nice_to_have": ["Docker", "Kubernetes", "AWS", "Deep Learning", "NLP", "Computer Vision"]
+  },
+  {
+    "id": "devops-engineer",
+    "title": "DevOps Engineer",
+    "category": "Infrastructure",
+    "description": "Automates infrastructure, deployment pipelines, and monitoring to help teams ship software quickly and reliably.",
+    "required_skills": ["Docker", "Kubernetes", "CI/CD", "Linux", "Git"],
+    "nice_to_have": ["AWS", "Terraform", "Jenkins", "Ansible", "Azure"]
+  },
+  {
+    "id": "cloud-engineer",
+    "title": "Cloud Engineer",
+    "category": "Infrastructure",
+    "description": "Designs, deploys, and manages scalable and secure cloud infrastructure across cloud platforms.",
+    "required_skills": ["AWS", "Docker", "Linux", "CI/CD"],
+    "nice_to_have": ["Azure", "GCP", "Kubernetes", "Terraform"]
+  },
+  {
+    "id": "mobile-dev",
+    "title": "Mobile App Developer",
+    "category": "Software Engineering",
+    "description": "Builds native or cross-platform mobile applications with a focus on performance and smooth user experience.",
+    "required_skills": ["Android", "Kotlin", "Java"],
+    "nice_to_have": ["Flutter", "React Native", "iOS", "Swift", "Firebase"]
+  },
+  {
+    "id": "ui-ux-designer",
+    "title": "UI/UX Designer",
+    "category": "Design",
+    "description": "Designs intuitive, visually compelling interfaces backed by user research, wireframes, and interactive prototypes.",
+    "required_skills": ["Figma", "UI Design", "UX Research", "Wireframing", "Prototyping"],
+    "nice_to_have": ["Adobe XD", "Photoshop", "Illustrator"]
+  },
+  {
+    "id": "product-manager",
+    "title": "Product Manager",
+    "category": "Product",
+    "description": "Defines product strategy and roadmap, working across engineering, design, and business to ship the right features.",
+    "required_skills": ["Communication", "Project Management", "Agile", "Data Analysis"],
+    "nice_to_have": ["JIRA", "Scrum", "SQL", "Leadership"]
+  },
+  {
+    "id": "qa-engineer",
+    "title": "QA / Test Engineer",
+    "category": "Software Engineering",
+    "description": "Ensures software quality through manual and automated testing, catching bugs before they reach production.",
+    "required_skills": ["Unit Testing", "SQL", "Git", "Problem Solving"],
+    "nice_to_have": ["Postman", "Python", "Agile", "JIRA"]
+  }
+]
